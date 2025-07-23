@@ -19,3 +19,12 @@ Only reference I've seen of this is a mention of "MWo2 Files" is at this archive
 Here's a sample of one of these headers
 
 <img width="779" height="205" alt="Sample segment info" src="https://github.com/user-attachments/assets/9eee1495-23ee-4ab3-abc9-4af4fa275cf8" />
+
+These can be seen loading into memory with pj64d's DMA Logger
+
+<img width="466" height="381" alt="Various instances of MWo2 segments being loaded into memory" src="https://github.com/user-attachments/assets/c95c63e1-9ac4-4e39-8e8e-2bef97f4e2bf" />
+
+In order, the sectors shown in the image are:
+- loadandsavebg
+- intro
+- gamecode
