@@ -28,3 +28,5 @@ In order, the sectors shown in the image are:
 - loadandsavebg
 - intro
 - gamecode
+
+As we can see, the "gamecode" segment's vram address in the DMA log matches it's "vramStart" value on the header
