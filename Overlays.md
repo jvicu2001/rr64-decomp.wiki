@@ -31,7 +31,7 @@ In order, the sectors shown in the image are:
 
 As we can see, the "gamecode" segment's vram address in the DMA log matches it's "vramStart" value on the header
 
-## Overlapping
-Do note that the segments in the same group (same vramStart) do overlap heavily with other groups. That's currently causing linker errors (multiple definitions)
+## Memory map general view
+~~Do note that the segments in the same group (same vramStart) do overlap heavily with other groups. That's currently causing linker errors (multiple definitions)~~ (Solution was to use the "symbol_name_format" option on each segment)
 
 <img width="600" height="795" alt="sector_vram_ranges" src="https://github.com/user-attachments/assets/4a2089e9-8bd8-4d54-9872-39d54d68e067" />
