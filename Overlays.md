@@ -1,5 +1,5 @@
-# Overlay header ?
-For most of the ROM, there are apparently segment's headers describing their VRAM mapping, size, number, and internal name.
+# Overlay header?
+For most of the ROM, there are apparently segments' headers describing their VRAM mapping, size, number, and internal name.
 
 Their current ImHex pattern is as follows
 ```c++
