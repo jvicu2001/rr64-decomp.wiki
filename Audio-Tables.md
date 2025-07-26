@@ -8,7 +8,7 @@
 * N64 WaveTables @ 0xCC3960
 * N64 PtrTablesV2 @ 0xE0CF90
 * N64 WaveTables @ 0xE0D0A0
-* N64 WaveTables @ 0x39040
+* N64 WaveTables @ 0xF39040
 * N64 PtrTablesV2 @ 0x1074940
 * N64 PtrTablesV2 @ 0x1074AC0
 * N64 WaveTables @ 0x1074BD0
